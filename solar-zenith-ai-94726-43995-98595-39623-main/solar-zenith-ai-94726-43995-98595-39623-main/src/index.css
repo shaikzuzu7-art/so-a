@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling and transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  @apply transition-colors duration-200;
+}
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Futuristic Tech Theme */
+    --background: 220 25% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 20% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Cyan Primary */
+    --primary: 180 100% 50%;
+    --primary-foreground: 220 25% 8%;
+    --primary-light: 180 100% 70%;
+    --primary-dark: 180 100% 35%;
+
+    /* Purple Secondary */
+    --secondary: 280 60% 55%;
+    --secondary-foreground: 210 40% 98%;
+    --secondary-light: 280 60% 70%;
+
+    /* Accent Gold */
+    --accent: 45 95% 55%;
+    --accent-foreground: 220 25% 8%;
+
+    --muted: 220 15% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 45 93% 58%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 220 15% 25%;
+    --input: 220 15% 25%;
+    --ring: 180 100% 50%;
+
+    --radius: 1rem;
+
+    /* Futuristic Gradients */
+    --gradient-cyber: linear-gradient(135deg, hsl(180 100% 50%) 0%, hsl(280 60% 55%) 100%);
+    --gradient-neon: linear-gradient(135deg, hsl(280 60% 55%) 0%, hsl(320 70% 60%) 100%);
+    --gradient-tech: linear-gradient(135deg, hsl(180 100% 50%) 0%, hsl(220 80% 50%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(45 95% 55%) 0%, hsl(180 100% 50%) 100%);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Neon Shadows */
+    --shadow-cyan: 0 0 20px hsl(180 100% 50% / 0.5);
+    --shadow-purple: 0 0 20px hsl(280 60% 55% / 0.5);
+    --shadow-gold: 0 0 20px hsl(45 95% 55% / 0.5);
+    --shadow-card: 0 4px 30px hsl(0 0% 0% / 0.5);
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 35% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 35% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 32 95% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 38 100% 70%;
+    --primary-dark: 28 90% 45%;
+
+    --secondary: 210 100% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 220 40% 85%;
+    --accent-foreground: 220 40% 10%;
+
+    --muted: 220 30% 18%;
+    --muted-foreground: 210 20% 65%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 220 30% 20%;
+    --input: 220 30% 18%;
+    --ring: 32 95% 55%;
+
+    --shadow-card: 0 4px 20px hsl(0 0% 0% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .hover-scale {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+}
